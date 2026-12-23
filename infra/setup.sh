@@ -16,7 +16,7 @@ g storage buckets update gs://$P-raw --versioning
 # Database. No network is allowed in; access goes through the Cloud SQL connector.
 g sql instances describe claims-db >/dev/null 2>&1 ||
   g sql instances create claims-db --database-version=POSTGRES_17 --edition=enterprise --region=$R \
-    --tier=db-custom-1-3840 --storage-type=SSD --storage-size=30 --storage-auto-increase \
+    --tier=db-g1-small --storage-type=SSD --storage-size=30 --storage-auto-increase \
     --backup --backup-start-time=07:00 --retained-backups-count=7 --deletion-protection --ssl-mode=ENCRYPTED_ONLY
 # Cap automatic disk growth at 60 GB so a bug can't run up the bill (gcloud has no flag for this).
 curl -sS --fail -X PATCH -H "Authorization: Bearer $(gcloud auth print-access-token)" -H 'Content-Type: application/json' \
