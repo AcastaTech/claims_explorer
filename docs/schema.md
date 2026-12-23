@@ -28,6 +28,7 @@ erDiagram
 | `core.ground_status` | A parcel or area: `open`, `restricted`, `held` or `unknown`, with the reason |
 | `core.changes` | New, renewed, transferred, moved, status changed, no longer listed |
 | `core.ingestion_runs` | One load: time, row counts, raw file, checksum, source date |
+| `core.tenure_index` | A slim copy of current tenures for fast filtering; refreshed after each load |
 | `core.geometry_repairs` | A shape we had to fix, and why |
 
 Use `core.current_tenures` and `core.current_ground` for today's picture.

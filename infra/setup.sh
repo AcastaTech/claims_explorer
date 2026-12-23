@@ -38,6 +38,14 @@ g projects add-iam-policy-binding $P --member=serviceAccount:$SA --role=roles/cl
 g storage buckets add-iam-policy-binding gs://$P-raw --member=serviceAccount:$SA --role=roles/storage.objectAdmin >/dev/null
 g secrets add-iam-policy-binding claims-db-password --member=serviceAccount:$SA --role=roles/secretmanager.secretAccessor >/dev/null
 
+# The explorer website: its own identity and a read-only database user. The loader's `init` creates that user.
+WEB=claims-explorer@$P.iam.gserviceaccount.com
+g iam service-accounts describe $WEB >/dev/null 2>&1 || { g iam service-accounts create claims-explorer; sleep 10; }
+g secrets describe claims-explorer-password >/dev/null 2>&1 ||
+  openssl rand -hex 24 | tr -d '\n' | g secrets create claims-explorer-password --replication-policy=user-managed --locations=$R --data-file=-
+g projects add-iam-policy-binding $P --member=serviceAccount:$WEB --role=roles/cloudsql.client --condition=None >/dev/null
+for sa in $SA $WEB; do g secrets add-iam-policy-binding claims-explorer-password --member=serviceAccount:$sa --role=roles/secretmanager.secretAccessor >/dev/null; done
+
 # New projects run builds as the default compute account, which starts with no access.
 g projects add-iam-policy-binding $P --member=serviceAccount:$(gcloud projects describe $P --format='value(projectNumber)')-compute@developer.gserviceaccount.com \
   --role=roles/cloudbuild.builds.builder --condition=None >/dev/null

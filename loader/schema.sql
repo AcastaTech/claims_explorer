@@ -147,3 +147,9 @@ FROM core.ground_status g, ST_Dump(g.geom) d
 WHERE g.valid_to IS NULL AND g.status = 'restricted' AND g.dataset NOT IN ('on_grid', 'qc_available_land')
 WITH NO DATA;
 CREATE INDEX IF NOT EXISTS restricted_pieces_geom ON core.restricted_pieces USING gist (geom);
+
+-- One slim row per current tenure, so filtering and random sampling don't read the full 1.6 GB table.
+-- The loader refreshes it after every load or publish.
+CREATE MATERIALIZED VIEW IF NOT EXISTS core.tenure_index AS
+SELECT id, jurisdiction, dataset, official_id, name, type, mineral, status, issue_date, due_date, area_ha, holders_original AS holders FROM core.current_tenures;
+CREATE UNIQUE INDEX IF NOT EXISTS tenure_index_id ON core.tenure_index (id);

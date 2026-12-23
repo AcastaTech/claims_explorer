@@ -12,6 +12,7 @@ from pathlib import Path
 
 import psycopg
 from google.cloud import storage
+from psycopg import sql
 
 from .load import Loader
 from .mapping import GROUND, TENURES
@@ -34,6 +35,22 @@ def init(conn) -> None:
         for d in DATASETS:
             conn.execute("""INSERT INTO core.datasets VALUES (%s, %s, %s, %s) ON CONFLICT (name) DO UPDATE SET url = excluded.url, not_published = excluded.not_published""",
                          [d.name, d.jur, d.url, not_published(d.name)])
+        if password := os.environ.get("EXPLORER_PASSWORD"):
+            grant_explorer(conn, password)
+
+
+def grant_explorer(conn, password: str) -> None:
+    """The explorer website's database user. It can read src and core, and nothing else."""
+    if not conn.execute("SELECT 1 FROM pg_roles WHERE rolname = 'explorer'").fetchone():
+        conn.execute("CREATE ROLE explorer LOGIN")
+    hashed = conn.pgconn.encrypt_password(password.encode(), b"explorer", b"scram-sha-256").decode()
+    conn.execute(sql.SQL("ALTER ROLE explorer CONNECTION LIMIT 12 PASSWORD {}").format(sql.Literal(hashed)))
+    conn.execute("ALTER ROLE explorer SET default_transaction_read_only = on")
+    conn.execute("ALTER ROLE explorer SET statement_timeout = '30s'")
+    conn.execute("GRANT USAGE ON SCHEMA src, core TO explorer")
+    conn.execute("GRANT SELECT ON ALL TABLES IN SCHEMA src, core TO explorer")
+    # Every load replaces its src table, so new tables need the same permission.
+    conn.execute("ALTER DEFAULT PRIVILEGES IN SCHEMA src, core GRANT SELECT ON TABLES TO explorer")
 
 
 def connect():
@@ -82,6 +99,9 @@ def main() -> int:
             failed.append(d.name)
             print(f"FAIL {d.name}: {type(e).__name__}: {str(e)[:500]}", flush=True)
             traceback.print_exc(limit=-3)
+    if any(d.name in TENURES and d.name not in failed for d in todo):
+        conn.execute("REFRESH MATERIALIZED VIEW CONCURRENTLY core.tenure_index")
+        conn.commit()
     return 1 if failed else 0
 
 
