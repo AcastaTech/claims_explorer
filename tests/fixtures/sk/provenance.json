@@ -1,0 +1,58 @@
+{
+  "dispositions": {
+    "source_url": "https://gis.saskatchewan.ca/arcgis/rest/services/Economy/Mineral_Tenure_Crown_Dispositions/MapServer/0",
+    "retrieved_at": "2026-12-23T09:11:00+00:00",
+    "licence": "Government of Saskatchewan Standard Unrestricted Use Data Licence 2.0",
+    "source_sha256": "46723366a9eb0a1c13d055868dc36464788a96c19ce23ec3da72b9cf81f3edd3",
+    "fixture_sha256": "d801121cda139e2c1be7b53d388e56b5588cf3ad5861255cc9c064cc2f734c54",
+    "features": 60,
+    "left_out_large_geometry": 0,
+    "holder_fields": {
+      "OWNERS": "colon_pct"
+    },
+    "changes": "Reprojected to EPSG:4326. Holder names and numbers replaced; staff IDs, labels and free text blanked.",
+    "source_stats": {
+      "count": 7395,
+      "latest_issue_raw": "2026-12-21",
+      "latest_issue": "2026-12-21",
+      "by": {
+        "Active": 7395
+      }
+    }
+  },
+  "reopening": {
+    "source_url": "https://gis.saskatchewan.ca/arcgis/rest/services/Economy/Mineral_Tenure_Crown_Dispositions/MapServer/2",
+    "retrieved_at": "2026-12-23T09:11:03+00:00",
+    "licence": "Government of Saskatchewan Standard Unrestricted Use Data Licence 2.0",
+    "source_sha256": "8ec65c94e786ea4f17ed58cd6b3f90e546a4977ece69cff236ae58fefeae5d43",
+    "fixture_sha256": "71b906d1475660a1c80f31863fedd5529609b6a141ab58be50384c4801ee9f5b",
+    "features": 38,
+    "left_out_large_geometry": 0,
+    "holder_fields": {
+      "HOLDERDESC": "colon_pct"
+    },
+    "changes": "Reprojected to EPSG:4326. Holder names and numbers replaced; staff IDs, labels and free text blanked.",
+    "source_stats": {
+      "count": 38,
+      "by": {
+        "PostedToReopen": 38
+      }
+    }
+  },
+  "lapsed": {
+    "source_url": "https://gis.saskatchewan.ca/arcgis/rest/services/Economy/Mineral_Tenure_Crown_Dispositions/MapServer/3",
+    "retrieved_at": "2026-12-23T09:11:05+00:00",
+    "licence": "Government of Saskatchewan Standard Unrestricted Use Data Licence 2.0",
+    "source_sha256": "7ff3642a5c74a2319a9b27b21b150a232aad3fc8d16754fbbfa6e10b9a16dfc3",
+    "fixture_sha256": "c3d94f2fecdfcdb581582a8fbc4c546d0f9d126446848ea61c46b0cc66fb616d",
+    "features": 60,
+    "left_out_large_geometry": 0,
+    "holder_fields": {
+      "OWNERS": "colon_pct"
+    },
+    "changes": "Reprojected to EPSG:4326. Holder names and numbers replaced; staff IDs, labels and free text blanked.",
+    "source_stats": {
+      "count": 324
+    }
+  }
+}

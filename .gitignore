@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env*
+# Raw or licence-restricted source data. Never commit.
+/samples_restricted/
+/data/

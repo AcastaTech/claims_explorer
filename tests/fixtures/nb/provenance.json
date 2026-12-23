@@ -1,0 +1,24 @@
+{
+  "claims_2020": {
+    "source_url": "https://gnb.socrata.com/api/views/4m9f-xs5a/files/cbae0b4c-cee1-4f3f-b3d2-599b6db05586?download=true&filename=Mineral_ClaimsClaims_miniers.zip",
+    "retrieved_at": "2026-12-23T09:15:32+00:00",
+    "licence": "Open Government Licence - New Brunswick",
+    "source_sha256": "de9142b35d9383b2638f8ea574583f781b3b2eae6f24b6399cf62c7d33f9461d",
+    "fixture_sha256": "3f2485e333cb5f2b7143ff39862882b86b83ddfe92eff15809278dbbbe0bb23e",
+    "features": 60,
+    "left_out_large_geometry": 0,
+    "holder_fields": {},
+    "changes": "Reprojected to EPSG:4326. Holder names and numbers replaced; staff IDs, labels and free text blanked.",
+    "source_stats": {
+      "count": 911,
+      "layer": "Mineral_ClaimsClaims_miniers",
+      "layers": [
+        "Mineral_ClaimsClaims_miniers"
+      ],
+      "by": {
+        "M": 911
+      },
+      "latest_issue": "2020-04-06T12:35:41.000Z"
+    }
+  }
+}

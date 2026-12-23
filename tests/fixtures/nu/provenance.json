@@ -1,0 +1,78 @@
+{
+  "claims": {
+    "source_url": "https://geo.sac-isc.gc.ca/geomatics/rest/services/Donnees_Ouvertes-Open_Data/Claim_minier_NU_Mineral_Claim/MapServer/0",
+    "retrieved_at": "2026-12-23T09:11:00+00:00",
+    "licence": "Open Government Licence - Canada",
+    "source_sha256": "5f36cb862709a27712b32e1897573c312634dddf2c98685424baba29f550c685",
+    "fixture_sha256": "7ad2d7871fc7f3eb17f920ac7fb5599d296321d10a1a22f684029582af006666",
+    "features": 56,
+    "left_out_large_geometry": 0,
+    "holder_fields": {
+      "OWNERS": "paren_pct"
+    },
+    "changes": "Reprojected to EPSG:4326. Holder names and numbers replaced; staff IDs, labels and free text blanked.",
+    "source_stats": {
+      "count": 34606,
+      "latest_issue_raw": "2121-11-06",
+      "latest_issue": "2026-11-30",
+      "by": {
+        "REINSTATED": 15,
+        "LEASED": 453,
+        "ACTIVE": 3792,
+        "CANCELLED": 27673,
+        "WITHDRAWN": 399,
+        "SUSPENDED": 107,
+        "CONVERTED": 2106,
+        "REFUSED": 61
+      }
+    }
+  },
+  "leases": {
+    "source_url": "https://geo.sac-isc.gc.ca/geomatics/rest/services/Donnees_Ouvertes-Open_Data/Bail_minier_NU_Mining_Lease/MapServer/0",
+    "retrieved_at": "2026-12-23T09:11:08+00:00",
+    "licence": "Open Government Licence - Canada",
+    "source_sha256": "6e8dd3121c4398593ef0bf0df658bfe60d769d2763b2ca583018ca06cc2922ff",
+    "fixture_sha256": "4688901fc2d0dbbd6a03039f315a1354d2d871e3d46980b8232447db101c6301",
+    "features": 42,
+    "left_out_large_geometry": 0,
+    "holder_fields": {
+      "OWNERS": "paren_pct"
+    },
+    "changes": "Reprojected to EPSG:4326. Holder names and numbers replaced; staff IDs, labels and free text blanked.",
+    "source_stats": {
+      "count": 893,
+      "latest_issue_raw": "2021-10-11",
+      "latest_issue": "2021-10-11",
+      "by": {
+        "REINSTATED": 3,
+        "ACTIVE": 525,
+        "CANCELLED": 356,
+        "WITHDRAWN": 9
+      }
+    }
+  },
+  "permits": {
+    "source_url": "https://geo.sac-isc.gc.ca/geomatics/rest/services/Donnees_Ouvertes-Open_Data/Permis_exploration_NU_Prospecting_Permit/MapServer/0",
+    "retrieved_at": "2026-12-23T09:11:15+00:00",
+    "licence": "Open Government Licence - Canada",
+    "source_sha256": "f6dd1392228288a45230e8db2c70d978ab774f3e4fc3960c2b0704cf19da53fc",
+    "fixture_sha256": "c56a1c23404260d71f6eec1d5592671ea94968a09d1bd152bafccdc7e9b55634",
+    "features": 37,
+    "left_out_large_geometry": 0,
+    "holder_fields": {
+      "OWNERS": "paren_pct"
+    },
+    "changes": "Reprojected to EPSG:4326. Holder names and numbers replaced; staff IDs, labels and free text blanked.",
+    "source_stats": {
+      "count": 2600,
+      "latest_issue_raw": "2020-02-01",
+      "latest_issue": "2020-02-01",
+      "by": {
+        "REINSTATED": 2,
+        "ACTIVE": 5,
+        "CANCELLED": 2103,
+        "EXPIRED": 490
+      }
+    }
+  }
+}

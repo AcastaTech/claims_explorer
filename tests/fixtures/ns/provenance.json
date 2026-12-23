@@ -1,0 +1,36 @@
+{
+  "mineral_rights": {
+    "source_url": "https://novascotia.ca/natr/meb/data/exe/dp493v1gd.ZIP",
+    "retrieved_at": "2026-12-23T09:11:00+00:00",
+    "licence": "Open Government Licence - Nova Scotia",
+    "source_sha256": "64aa726b2362676d1afe138ac54563c6dab40627686e67b826dd27e72bc2a832",
+    "fixture_sha256": "7f342085d4b2423c955ad46f4494c8fa2727f24c4dd0cb79bb9dab53ae01c919",
+    "features": 37,
+    "left_out_large_geometry": 0,
+    "holder_fields": {
+      "HOLDR_NAME": "whole"
+    },
+    "changes": "Reprojected to EPSG:4326. Holder names and numbers replaced; staff IDs, labels and free text blanked.",
+    "source_stats": {
+      "count": 2239,
+      "layer": "t493nsal_mineral_rights_dp",
+      "layers": [
+        "t493nsal_mineral_rights_dp",
+        "t493nsal_2026_10OCT_15_0205"
+      ],
+      "by": {
+        "Good Standing": 2073,
+        "Renewal Application": 96,
+        "New Application": 57,
+        "Late Renewal Application": 7,
+        "Expired (to be removed at 10:00 AM)": 4,
+        "Transfer Application": 1,
+        "nan": 1
+      },
+      "latest_issue": "2026-10-13 00:00:00+00:00",
+      "extracted_at": [
+        "2026_10OCT_15_0206"
+      ]
+    }
+  }
+}

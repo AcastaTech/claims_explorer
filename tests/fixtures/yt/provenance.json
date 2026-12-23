@@ -1,0 +1,102 @@
+{
+  "quartz_claims": {
+    "source_url": "https://mapservices.gov.yk.ca/arcgis/rest/services/GeoYukon/GY_Mining/MapServer/36",
+    "retrieved_at": "2026-12-23T09:11:00+00:00",
+    "licence": "Open Government Licence - Yukon",
+    "source_sha256": "24362e8e2032de3b99cb8e04905713101eef01660f7877fe0b43fd857f2d670d",
+    "fixture_sha256": "d3542219ba468ac2cf342e02ed0cdc54ad64a64d86eda768b2f2359e2f97e4a7",
+    "features": 60,
+    "left_out_large_geometry": 0,
+    "holder_fields": {
+      "OWNER_NAME": "dash_pct"
+    },
+    "changes": "Reprojected to EPSG:4326. Holder names and numbers replaced; staff IDs, labels and free text blanked.",
+    "source_stats": {
+      "count": 170031,
+      "latest_issue_raw": "2026-12-17",
+      "latest_issue": "2026-12-17",
+      "by": {
+        "Pending": 1666,
+        "Expired": 3591,
+        "Active": 164774
+      }
+    }
+  },
+  "placer_claims": {
+    "source_url": "https://mapservices.gov.yk.ca/arcgis/rest/services/GeoYukon/GY_Mining/MapServer/11",
+    "retrieved_at": "2026-12-23T09:11:05+00:00",
+    "licence": "Open Government Licence - Yukon",
+    "source_sha256": "fd052e3920bef404456079ef0b7888ea1b4c9759d9bf11337cd0a45ef70b72b7",
+    "fixture_sha256": "a15ea55b2eae6527a5566811f9593d0282c8150fb88a6b58bde9dbb0c6d5bf21",
+    "features": 60,
+    "left_out_large_geometry": 0,
+    "holder_fields": {
+      "OWNER_NAME": "dash_pct"
+    },
+    "changes": "Reprojected to EPSG:4326. Holder names and numbers replaced; staff IDs, labels and free text blanked.",
+    "source_stats": {
+      "count": 35150,
+      "latest_issue_raw": "2026-12-03",
+      "latest_issue": "2026-12-03",
+      "by": {
+        "Pending": 287,
+        "Expired": 435,
+        "Active": 34428
+      }
+    }
+  },
+  "withdrawn": {
+    "source_url": "https://mapservices.gov.yk.ca/arcgis/rest/services/GeoYukon/GY_Mining/MapServer/54",
+    "retrieved_at": "2026-12-23T09:11:10+00:00",
+    "licence": "Open Government Licence - Yukon",
+    "source_sha256": "029c653261c3a922cd66122de7b3435b8df74063588fb11128db231fe1d5ed0b",
+    "fixture_sha256": "2bf44f9c4d33756fd13e24973a7f1eb7e4def43d040607b031d0e599e8fb8672",
+    "features": 38,
+    "left_out_large_geometry": 13,
+    "holder_fields": {},
+    "changes": "Reprojected to EPSG:4326. Holder names and numbers replaced; staff IDs, labels and free text blanked.",
+    "source_stats": {
+      "count": 1646,
+      "by": {
+        "Habitat Protection Area": 10,
+        "Reserve": 1,
+        "Lot": 3,
+        "Settlement Land": 1,
+        "TRTFN": 1,
+        "WRFN": 1,
+        "Withdrawal": 1,
+        "Buffer Area": 1,
+        "Special Management Area": 1,
+        "Natural Environment Park": 1,
+        "City": 1,
+        "SFN Settlement Land Cat B ": 3,
+        "Regional Land Use Plan": 1,
+        "FN Settlement Land Cat B": 1549,
+        "Airport": 6,
+        "Prohibition Area": 1,
+        "National Park": 5,
+        "National Park Reserve": 2,
+        "LFN": 2,
+        "Mine Site": 6,
+        "Territorial Park": 5,
+        "National Historic Site": 1,
+        "Flight Strip": 1,
+        "outside the Ross River Area": 1,
+        "Heritage Site": 1,
+        "Ecological Reserve": 1,
+        "Municipal Boundary": 1,
+        "Historic Site": 10,
+        "Airfield": 2,
+        "National Wildlife Area": 1,
+        "Area": 1,
+        "Aerodrome": 1,
+        "Conservation Areas": 13,
+        "Wilderness Preserve": 1,
+        "Airstrip": 1,
+        "Protected Area": 3,
+        "Road and Buffer": 1,
+        "Ice Patch Sites": 4
+      }
+    }
+  }
+}

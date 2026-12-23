@@ -1,0 +1,63 @@
+{
+  "tenure": {
+    "source_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_MINERAL_TENURE.MTA_ACQUIRED_TENURE_SVW",
+    "retrieved_at": "2026-12-23T09:11:00+00:00",
+    "licence": "Open Government Licence - British Columbia",
+    "source_sha256": "a376ee2d36047b9a85c91fc781f285c9b70597c74237cd02b779b4e9ed411d0e",
+    "fixture_sha256": "7487acebaa36fa94ce364b4751d5bbfab1f1ef5a863d2310fe7a8b58326b0cb6",
+    "features": 47,
+    "left_out_large_geometry": 0,
+    "holder_fields": {
+      "OWNER_NAME": "whole",
+      "CLIENT_NUMBER_ID": "number"
+    },
+    "changes": "Reprojected to EPSG:4326. Holder names and numbers replaced; staff IDs, labels and free text blanked.",
+    "source_stats": {
+      "count": 42641,
+      "by": {
+        "Fractional Claim": 356,
+        "Four Post Claim": 1459,
+        "Two Post Claim": 2968,
+        "Placer Claim": 602,
+        "Mining Lease": 447,
+        "Two Post Bid Claim": 36,
+        "Lease Of Placer Minerals": 119,
+        "RCG Claim": 152,
+        "Placer Lease": 78,
+        "One Post Claim": 1,
+        "Mineral Cell Title Submission": 27227,
+        "Placer Cell Title Submission": 8263,
+        "Placer Mining Lease": 1,
+        "Two Post Compensation Claim": 8,
+        "Coal License": 858,
+        "Coal Lease": 25,
+        "Coal License Application": 41
+      },
+      "latest_issue": "2026-12-22Z"
+    }
+  },
+  "reserves": {
+    "source_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_MINERAL_TENURE.MTA_SITE_SP",
+    "retrieved_at": "2026-12-23T09:11:18+00:00",
+    "licence": "Open Government Licence - British Columbia",
+    "source_sha256": "aa3bc4b5deafd7dab925ebc30e5d4577da2784e765826c6d409d2d5f1502bbaf",
+    "fixture_sha256": "a7104469eb565d83a92dadf625c3bb966aae6b1e61bd042764c6cb10803bc5b2",
+    "features": 45,
+    "left_out_large_geometry": 12,
+    "holder_fields": {
+      "CLIENT_NUMBER_ID": "number"
+    },
+    "changes": "Reprojected to EPSG:4326. Holder names and numbers replaced; staff IDs, labels and free text blanked.",
+    "source_stats": {
+      "count": 2383,
+      "by": {
+        "Conditional Registration Reserve": 179,
+        "Designated Placer Lease Area": 107,
+        "No Registration Reserve": 1992,
+        "Release Required (Conditional)": 46,
+        "Designated Placer Claim Area": 52,
+        "Heritage/Historic Site": 7
+      }
+    }
+  }
+}
