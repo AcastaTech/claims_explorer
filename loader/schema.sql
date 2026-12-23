@@ -138,3 +138,12 @@ WHERE t.unlisted_at IS NULL;
 
 CREATE OR REPLACE VIEW core.current_ground AS
 SELECT * FROM core.ground_status WHERE valid_to IS NULL;
+
+-- Restricted areas cut into small pieces, so "is this parcel restricted?" is quick.
+-- Some registry shapes hold millions of points. Refresh after publishing: python -m loader refresh
+CREATE MATERIALIZED VIEW IF NOT EXISTS core.restricted_pieces AS
+SELECT g.id AS ground_id, g.jurisdiction, g.dataset, g.reason, g.minerals, ST_Subdivide(d.geom, 128) AS geom
+FROM core.ground_status g, ST_Dump(g.geom) d
+WHERE g.valid_to IS NULL AND g.status = 'restricted' AND g.dataset NOT IN ('on_grid', 'qc_available_land')
+WITH NO DATA;
+CREATE INDEX IF NOT EXISTS restricted_pieces_geom ON core.restricted_pieces USING gist (geom);

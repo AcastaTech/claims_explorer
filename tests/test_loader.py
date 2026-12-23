@@ -116,3 +116,12 @@ def test_smaller_pages_when_the_server_struggles():
     _, expected, batches = loader.arcgis(Dataset("x", "ON", "https://example.test/0"))
     assert [row[0] for batch in batches for row in batch] == list(range(expected))
     assert min(asked) <= 5
+
+
+def test_quebec_available_land_checks_restrictions_before_saying_open():
+    from loader.mapping import GROUND
+    from loader.publish import OVERLAYS
+
+    assert "restricted_pieces" in OVERLAYS["qc_available_land"]
+    status = GROUND["qc_available_land"].status
+    assert status.index("'restricted'") < status.index("'unknown'") < status.index("'open'")

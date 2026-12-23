@@ -43,3 +43,6 @@ The GESTIM user agreement (`entente.pdf`) and user guide, in the same download a
 | yes | yes, as our own map | unconfirmed (agreement is silent) | derived data only; raw files no | yes |
 
 **For the lawyer:** does a cleaned CSV export count as a derived product?
+
+## Available land is not all open
+Checked 2026-12-23: in a random sample of 13,802 parcels listed as available and not private, 3,611 (26%) had their centre inside an area where exploration is prohibited or temporarily suspended. Most are proposed protected areas, proposed parks and national parks. We mark those `restricted`.

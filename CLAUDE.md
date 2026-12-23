@@ -19,6 +19,7 @@ gcloud run jobs execute load --project=acasta-claims --region=northamerica-north
 gcloud run jobs execute load --project=acasta-claims --region=northamerica-northeast1 --args=publish,bc   # re-run the mapping only
 ```
 After changing `loader/schema.sql` or `loader/sources.py`, deploy, then run with `--args=init` while no load is running.
+Quebec order: load `qc_restrictions`, run `--args=refresh`, then publish `qc_available_land`. Its "available" file ignores the restrictions.
 Always pass `--project=acasta-claims`; the machine's default project is a different product. Load data in Cloud Run, not on the laptop.
 
 ## Where things are
@@ -57,4 +58,5 @@ Always pass `--project=acasta-claims`; the machine's default project is a differ
 | 2026-12-23 | Owner: no payments; a single "approved by owner" flag gates walled features |
 | 2026-12-23 | Owner: load every jurisdiction now, including Ontario and Newfoundland and Labrador, while seeking permission. They stay `cleared_to_publish = false`. |
 | 2026-12-23 | Cloud SQL in Montréal, about US$37/month on `db-g1-small`; larger only during big loads |
+| 2026-12-23 | A Quebec parcel is `open` only if its centre is outside prohibited and suspended areas (about 26% of a sample was inside) |
 | 2026-12-23 | One `src` table per dataset feeds the `core` tables. An unknown status stops the publish. |

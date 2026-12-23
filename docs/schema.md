@@ -37,6 +37,7 @@ Use `core.current_tenures` and `core.current_ground` for today's picture.
 - `work_dollars` differs by registry: unused credit in Quebec, total spending in Newfoundland and Labrador. Never compare them. BC gives a count in `work_filings`.
 - Nunavut and NWT include old records. Filter on `status`.
 - One Newfoundland licence covers many claims, so compare jurisdictions by **area**, not count.
+- Quebec and Ontario overlays test the **centre** of a parcel. An `open` parcel can still be partly restricted at its edges.
 - `reopens_at` never proves that ground is open.
 - Areas can overlap (restrictions over claims, placer over hard rock). Don't add them up without an overlay.
 - The first load is a baseline. Changes are logged from the second load on.

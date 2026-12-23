@@ -1,4 +1,5 @@
 """python -m loader init                    create or update the common tables (run with no loads in progress)
+python -m loader refresh                 rebuild core.restricted_pieces
 python -m loader load on_claims qc ...   download, load and publish datasets or whole jurisdictions
 python -m loader publish on_claims ...   re-run only the mapping on data already loaded
 """
@@ -44,13 +45,19 @@ def main() -> int:
     wanted = {w for arg in wanted for w in arg.lower().split(",")}
     todo = [d for d in DATASETS if d.name in wanted or d.jur.lower() in wanted]
     unknown = wanted - {d.name for d in DATASETS} - {d.jur.lower() for d in DATASETS}
-    if command not in ("init", "load", "publish") or unknown or (not todo and command != "init"):
+    if command not in ("init", "refresh", "load", "publish") or unknown or (not todo and command in ("load", "publish")):
         print(__doc__, unknown or "")
         return 2
     conn = connect()
     if command == "init" or not conn.execute("SELECT to_regclass('core.changes')").fetchone()[0]:
         init(conn)
     conn.commit()
+    if command == "refresh":
+        conn.execute("REFRESH MATERIALIZED VIEW core.restricted_pieces")
+        conn.execute("ANALYZE core.restricted_pieces")
+        conn.commit()
+        print("OK   refresh", flush=True)
+        return 0
     bucket = storage.Client().bucket(os.environ["RAW_BUCKET"])
     failed = []
     # Tenures first: Ontario's grid is compared with them.

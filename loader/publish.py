@@ -14,6 +14,11 @@ HELD = """LEFT JOIN LATERAL (SELECT EXISTS (SELECT 1 FROM core.tenure_versions v
   WHERE v.valid_to IS NULL AND t.unlisted_at IS NULL AND t.jurisdiction = 'ON' AND v.status NOT IN ('ended')
   AND v.geom && ST_PointOnSurface(r.geom) AND ST_Intersects(v.geom, ST_PointOnSurface(r.geom)))
   AND r.cell_status_code = 'U' AS held) h ON true"""
+# Quebec's "available" file ignores its own restrictions layer, so check each parcel's centre against it.
+CLOSED = """LEFT JOIN LATERAL (SELECT z.reason FROM core.restricted_pieces z WHERE z.jurisdiction = 'QC'
+  AND z.geom && ST_Transform(ST_PointOnSurface(r.geom), 4326) AND ST_Intersects(z.geom, ST_Transform(ST_PointOnSurface(r.geom), 4326))
+  ORDER BY z.reason LIMIT 1) z ON true"""
+OVERLAYS = {"on_grid": HELD, "qc_available_land": CLOSED}
 
 
 def publish(conn, dataset: str, jur: str, run_id: int) -> str:
@@ -128,7 +133,7 @@ def publish_tenures(conn, dataset, jur, run_id, m: Tenure) -> str:
 
 def publish_ground(conn, dataset, jur, run_id) -> str:
     m = GROUND[dataset]
-    join = HELD if dataset == "on_grid" else ""
+    join = OVERLAYS.get(dataset, "")
     rows, ids, blank = staged(conn, dataset, f"""SELECT ({m.id})::text AS official_id, {m.status} AS status, ({m.reason})::text AS reason, nullif(({m.reason_original})::text, '') AS reason_original,
         coalesce(nullif(({m.minerals})::text, ''), 'all') AS minerals, ({m.reopens})::timestamptz AS reopens_at, r.ctid AS listing,
         ST_Force2D(ST_Transform(r.geom, 4326)) AS g FROM src.{dataset} r {join} WHERE {m.where}""", run_id)
