@@ -1,7 +1,7 @@
 {
   "active_claims": {
     "source_url": "https://www.apps.geomatics.gov.nt.ca/arcgis/rest/services/GNWT/Economy_LCC/MapServer/1",
-    "retrieved_at": "2026-12-23T09:11:00+00:00",
+    "retrieved_at": "2026-12-23T09:19:07+00:00",
     "licence": "Open Government Licence - Northwest Territories",
     "source_sha256": "4e0bc3d106143cf669ee0f52118864d262e9c5215e8cf34f545530b7e874304c",
     "fixture_sha256": "ed67172fbe46211b2a97f770e948ca1b5f06d7d0e1f3b202310f0fb1a1536cf8",
@@ -22,7 +22,7 @@
   },
   "inactive_claims": {
     "source_url": "https://www.apps.geomatics.gov.nt.ca/arcgis/rest/services/GNWT/Economy_LCC/MapServer/6",
-    "retrieved_at": "2026-12-23T09:11:04+00:00",
+    "retrieved_at": "2026-12-23T09:19:14+00:00",
     "licence": "Open Government Licence - Northwest Territories",
     "source_sha256": "3527d677a7e65a082d8f92513198a5707cb6256aa3be72942eb1ab4425441608",
     "fixture_sha256": "93fa2ad12090e75bee2f4ac4dcaf3351d4ec91120d115cd3e9f53b0fd9a8b62a",
@@ -45,7 +45,7 @@
   },
   "leases": {
     "source_url": "https://www.apps.geomatics.gov.nt.ca/arcgis/rest/services/GNWT/Economy_LCC/MapServer/2",
-    "retrieved_at": "2026-12-23T09:11:09+00:00",
+    "retrieved_at": "2026-12-23T09:19:22+00:00",
     "licence": "Open Government Licence - Northwest Territories",
     "source_sha256": "fcb4ece8463071a12ba87ff0bb57cc6c1fb5cdddce6fc8c9be5a85becaca8290",
     "fixture_sha256": "ab157141c6a181d5070fc7663063b11ad5cd7881e79c862b0a0664f122940e1c",
@@ -67,7 +67,7 @@
   },
   "permits": {
     "source_url": "https://www.apps.geomatics.gov.nt.ca/arcgis/rest/services/GNWT/Economy_LCC/MapServer/3",
-    "retrieved_at": "2026-12-23T09:11:13+00:00",
+    "retrieved_at": "2026-12-23T09:19:26+00:00",
     "licence": "Open Government Licence - Northwest Territories",
     "source_sha256": "f6d987cedd8fb4769ee09b4d5dc7b70811bc76feb2e5b62e602217d9a9e61571",
     "fixture_sha256": "f9cce01d11ef07848d219e523c187faa9c25f30197985ffd55fd9aff4dad0506",

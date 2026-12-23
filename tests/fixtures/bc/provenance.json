@@ -1,9 +1,9 @@
 {
   "tenure": {
     "source_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_MINERAL_TENURE.MTA_ACQUIRED_TENURE_SVW",
-    "retrieved_at": "2026-12-23T09:11:00+00:00",
+    "retrieved_at": "2026-12-23T09:19:07+00:00",
     "licence": "Open Government Licence - British Columbia",
-    "source_sha256": "a376ee2d36047b9a85c91fc781f285c9b70597c74237cd02b779b4e9ed411d0e",
+    "source_sha256": "694afd378971ecc43053f447d003c6158140c2bf8937aec416ffb60b365540b6",
     "fixture_sha256": "7487acebaa36fa94ce364b4751d5bbfab1f1ef5a863d2310fe7a8b58326b0cb6",
     "features": 47,
     "left_out_large_geometry": 0,
@@ -38,9 +38,9 @@
   },
   "reserves": {
     "source_url": "https://openmaps.gov.bc.ca/geo/pub/WHSE_MINERAL_TENURE.MTA_SITE_SP",
-    "retrieved_at": "2026-12-23T09:11:18+00:00",
+    "retrieved_at": "2026-12-23T09:19:30+00:00",
     "licence": "Open Government Licence - British Columbia",
-    "source_sha256": "aa3bc4b5deafd7dab925ebc30e5d4577da2784e765826c6d409d2d5f1502bbaf",
+    "source_sha256": "070e40f4d252cabdefd472987ccb29771ea6261175b8ad6a4fb403796aa39acd",
     "fixture_sha256": "a7104469eb565d83a92dadf625c3bb966aae6b1e61bd042764c6cb10803bc5b2",
     "features": 45,
     "left_out_large_geometry": 12,

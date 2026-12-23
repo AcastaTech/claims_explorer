@@ -1,7 +1,7 @@
 {
   "active_titles": {
     "source_url": "https://diffusion.mern.gouv.qc.ca/Public/GESTIM/telechargements/Province_shape/TITRES_ACTIFS_ACTIVE_TITLES.zip",
-    "retrieved_at": "2026-12-23T09:16:05+00:00",
+    "retrieved_at": "2026-12-23T09:19:07+00:00",
     "licence": "GESTIM digital data user agreement",
     "source_sha256": "0622468641cb836a4a42e436842b67222e5a811f6e441f7745a1ab59e3a13f5c",
     "fixture_sha256": "1be942e7c238b93267f554c16e2565379b64beb4397944c6ab5d104e07b10f16",
@@ -30,7 +30,7 @@
   },
   "pending": {
     "source_url": "https://diffusion.mern.gouv.qc.ca/Public/GESTIM/telechargements/Province_shape/TITRES%20DEMANDE_TITLES%20PENDING_ALL.zip",
-    "retrieved_at": "2026-12-23T09:16:06+00:00",
+    "retrieved_at": "2026-12-23T09:19:09+00:00",
     "licence": "GESTIM digital data user agreement",
     "source_sha256": "b64c65eac59af0ddc761fc40c21fe1322705ade1856180705c0759f8724a6901",
     "fixture_sha256": "2daa71a051dfe2f303fd40a42e6a73d2a4eb1733ed6e1bd61b902af3136231ac",
@@ -53,7 +53,7 @@
   },
   "available_land": {
     "source_url": "https://diffusion.mern.gouv.qc.ca/Public/GESTIM/telechargements/Province_shape/TERRAIN%20OUVERT_AVAILABLE%20LAND_ALL.zip",
-    "retrieved_at": "2026-12-23T09:16:06+00:00",
+    "retrieved_at": "2026-12-23T09:19:09+00:00",
     "licence": "GESTIM digital data user agreement",
     "source_sha256": "fdaf72a4a4891943fce00e84582b9dface5b33c30c9ca42e543cd740b4302e56",
     "fixture_sha256": "456111885b0952f66387707ca58171547ed69cfa35be9749b50903c6addf35cb",
@@ -76,7 +76,7 @@
   },
   "restrictions": {
     "source_url": "https://diffusion.mern.gouv.qc.ca/Public/GESTIM/telechargements/Province_shape/AUTRES.zip",
-    "retrieved_at": "2026-12-23T09:16:12+00:00",
+    "retrieved_at": "2026-12-23T09:19:14+00:00",
     "licence": "GESTIM digital data user agreement",
     "source_sha256": "1fa1f494ab778754500694768608997fb649fde9cbab2baf192b076fb26aa4ec",
     "fixture_sha256": "7cae4448e79f458bd8f8e601877524f7832e03f25fa11e70c0f17f0cad32838a",

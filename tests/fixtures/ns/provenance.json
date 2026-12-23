@@ -1,7 +1,7 @@
 {
   "mineral_rights": {
     "source_url": "https://novascotia.ca/natr/meb/data/exe/dp493v1gd.ZIP",
-    "retrieved_at": "2026-12-23T09:11:00+00:00",
+    "retrieved_at": "2026-12-23T09:19:07+00:00",
     "licence": "Open Government Licence - Nova Scotia",
     "source_sha256": "64aa726b2362676d1afe138ac54563c6dab40627686e67b826dd27e72bc2a832",
     "fixture_sha256": "7f342085d4b2423c955ad46f4494c8fa2727f24c4dd0cb79bb9dab53ae01c919",
