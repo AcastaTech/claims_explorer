@@ -3,10 +3,19 @@ name = "claims"
 version = "0.0.0"
 description = "Canada-wide mineral tenure database and map"
 requires-python = ">=3.12"
-dependencies = ["httpx>=0.27", "pyogrio>=0.10", "geopandas>=1.0"]
+dependencies = [
+    "httpx>=0.27",
+    "pyogrio>=0.10",
+    "geopandas>=1.0",
+    "psycopg[binary]>=3.2",
+    "pyarrow>=17",
+    "google-cloud-storage>=2.18",
+    "shapely>=2",
+]
 
 [dependency-groups]
 dev = ["pytest>=8", "pypdf>=5"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]

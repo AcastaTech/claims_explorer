@@ -4,14 +4,14 @@ Drafts only. **Nothing has been sent.** Fill in the brackets. Send Ontario first
 
 ## Shared description (paste into each)
 
-> We are building a public map of mineral tenure across Canada. It would show tenure boundaries, status and dates, with a link to your registry and a notice that it is unofficial. Some features will be paid. We would refresh from your published service at a rate you find acceptable. We will not publish contact details.
+> We are building a public map of mineral tenure across Canada. It is an informational and educational site, run by a company, with no charge and no sale of the data. It would show tenure boundaries, status and dates, with a link to your registry and a notice that it is unofficial. Some parts, such as holder names, are only for visitors we approve individually, and we may speak with those visitors about their needs. We would refresh from your published service at a rate you find acceptable. We will not publish contact details.
 >
 > Please confirm in writing whether we may:
 > 1. store copies and keep a history of changes;
 > 2. show the data on a public website, including as map tiles;
 > 3. show holder names, for companies and for individuals;
 > 4. let users export selected records;
-> 5. do this as a commercial product.
+> 5. do this as a company, even though we charge nothing.
 >
 > Please also tell us about any fee, attribution wording or refresh limit.
 
@@ -39,7 +39,7 @@ Drafts only. **Nothing has been sent.** Fill in the brackets. Send Ontario first
 
 > [Shared description]
 >
-> The open data portal lists Mineral Claims under the Open Government Licence - New Brunswick, but the map service metadata says "not to distribute". Which applies? The portal copy dates from April 2020 and the live service was unavailable on 23 December 2026. Could you publish claim status, holder and expiry date?
+> The open data portal lists Mineral Claims under the Open Government Licence - New Brunswick, but the map service metadata says "not to distribute". Which applies? The portal copy dates from April 2020 and the live service was briefly unavailable on 23 December 2026. Could you publish claim status, holder and expiry date?
 
 ## 4. Manitoba
 **To:** Mines Branch [confirm the address on gov.mb.ca]

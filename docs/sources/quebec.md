@@ -8,7 +8,7 @@
 | Endpoint | `https://diffusion.mern.gouv.qc.ca/Public/GESTIM/telechargements/Province_shape/` |
 | Format, login | Shapefile ZIPs, no login. A 710 MB GeoPackage also exists. |
 | CRS | EPSG:4269 |
-| Refresh | Weekly; every file was modified Monday 2026-12-21 |
+| Refresh | At least weekly. Files changed on Monday 2026-12-21 and again on Tuesday 2026-12-22. |
 
 The ZIP path in the build brief now returns 404.
 
@@ -16,7 +16,7 @@ The ZIP path in the build brief now returns 404.
 |---|---:|---|
 | `TITRES_ACTIFS_ACTIVE_TITLES.zip` | 237,256 shapes, 218,153 titles | `held` |
 | `TERRAIN%20OUVERT_AVAILABLE%20LAND_ALL.zip` | 2,945,898 | `open` |
-| `TITRES%20DEMANDE_TITLES%20PENDING_ALL.zip` | 6,854 | `unknown` (pending) |
+| `TITRES%20DEMANDE_TITLES%20PENDING_ALL.zip` | 6,854 applications on 1,829 parcels | `unknown` (pending) |
 | `AUTRES.zip`, layer `CONTRAINTES_RESTRICTIONS` | 7,195 | `restricted` |
 
 One title can have several shapes, so count distinct `TIT_NO`, not rows.
@@ -32,7 +32,7 @@ One title can have several shapes, so count distinct `TIT_NO`, not rows.
 
 ## Tenure and ground status
 - The claim (`CDC`, obtained by map designation) was renamed **exclusive exploration right** by a law assented to 29 November 2024. The official page says it renews for two-year periods. Initial term: secondary sources say three years; statute not read.
-- `TERR_PRIVE` flags private land inside the available-land file. How private land limits staking after the 2024 law is **unconfirmed**. Show it as `unknown` until settled.
+- `TERR_PRIVE` flags private land inside the available-land file. The restrictions layer also lists "Parcel of land in the private domain" as **exploration prohibited** (code 9). Show it as `unknown` in the open-land table; the restriction overlay decides.
 - Restrictions: temporary suspension 4,431; allowed with conditions 1,726; prohibited 1,022; others 16.
 
 ## Licence

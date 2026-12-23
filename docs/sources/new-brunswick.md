@@ -1,13 +1,13 @@
 # New Brunswick
 
-**Rating: YELLOW, weak. Boundaries only, and the live service is down.** Checked 2026-12-23.
+**Rating: YELLOW, weak. Boundaries only.** Checked 2026-12-23.
 
 ## Access
 | Item | Live service | Open data portal copy |
 |---|---|---|
 | Endpoint | `https://gis-erd-der.gnb.ca/server/rest/services/OpenData/Mineral_Claims/MapServer/0` | `https://gnb.socrata.com/datasets/4m9f-xs5a` |
 | Count | 1,379 | 911 in the ZIP |
-| Currency | Worked once, then returned "Could not access any server machines" on every retry | **April 2020** |
+| Currency | Current; down for part of 2026-12-23, then back with 1,380 records | **April 2020** |
 | CRS | EPSG:2953 | EPSG:4326 |
 
 The NB e-CLAIMS registry site returned 403 to our client. We did not try to get around it.

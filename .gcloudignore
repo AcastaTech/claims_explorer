@@ -1,0 +1,4 @@
+*
+!loader
+!Dockerfile
+**/__pycache__

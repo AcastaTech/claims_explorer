@@ -1,6 +1,6 @@
 # British Columbia
 
-**Rating: GREEN for tenures. "Open to stake" can't be firm.** Checked 2026-12-23.
+**Rating: GREEN.** Checked 2026-12-23.
 
 ## Access
 | Item | Value |
@@ -27,9 +27,9 @@
 ## Tenure and ground status
 - **Cell claims** are chosen on an online grid. **Legacy claims** (two-post, four-post) came from physical stakes and don't follow the grid.
 - A claim forfeits at midnight on its good-to date if no work or cash payment is registered. A forfeited cell opens at 10:00:01 the next morning; ground under a legacy claim opens at once ([Claims FAQ](https://www2.gov.bc.ca/gov/content/industry/mineral-exploration-mining/mineral-titles/frequently-asked-questions/claims-faq)).
-- Since 26 March 2025, a claim needs First Nations consultation **before** registration. Cells are tied up meanwhile: the program page showed 1,521 applications in process. Their locations are "Access Only", not openly published.
+- Since 26 March 2025, a claim needs First Nations consultation **before** registration. Cells are tied up meanwhile. **Correction:** the separate application datasets are "Access Only", but the open tenure layer does include applications in process: 1,493 rows with `TENURE_SUB_TYPE_DESCRIPTION = APPLICATION` (985 mineral, 467 placer, 41 coal), close to the 1,521 on the program page.
 
-So BC ground is `held`, `restricted`, or `unknown`. We should label the last group "no recorded tenure; may have a pending application", not `open`.
+So BC ground with no tenure, application or reserve is a good **candidate** for open. The registry does not say "open" itself, so keep it `unknown` with that reason until we decide otherwise.
 
 ## Licence
 [Open Government Licence - British Columbia](https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc) allows commercial use with attribution, and exempts Personal Information.
